@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+*.parquet
+*.csv
+*.zip
+*.json
+
+# Large folders
+datamart/
+data/
+stability_output/
+logs/
+model_bank/
+
+# Airflow
+airflow_logs/
+dags/__pycache__/
+
+# Trash folders
+.TRASH*/
